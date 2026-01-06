@@ -1,0 +1,9 @@
+
+
+Add your wallet phras or privat key
+
+Add Your Token Contract 
+
+Run npm install to ensure dependencies are installed correctly.
+
+Run node trad.js .
